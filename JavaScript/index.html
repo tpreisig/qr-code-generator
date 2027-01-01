@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <main class="wrapper">
+    <header>
+      <h1>QR Code Generator</h1>
+      <p>Enter text or a URL to create a QR code.</p>
+    </header>
+
+    <form id="qr-form">
+      <label for="qr-input">Text or URL</label>
+      <input
+        id="qr-input"
+        type="text"
+        placeholder="https://example.com"
+        autocomplete="off"
+        required
+      >
+      <button class="generate-button" type="submit">Generate QR Code</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="qr-area" class="qr-area" aria-label="Generated QR code">
+      <div id="qr-code" class="qr-code"></div>
+      <div>
+        <a id="download-link" class="download-link" hidden>
+          Save QR Code as PNG
+        </a>
+      </div>
+    </section>
+  </main>
+</html>
